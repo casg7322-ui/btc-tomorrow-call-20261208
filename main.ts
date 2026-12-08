@@ -7,13 +7,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Final call. Chosen from 15 scored drafts (see CALLS-DRAFT.md in
-// the build directory): it breaks the measured Dec 7 low ($45,868)
-// toward the 38.2% retracement ($45,740) of the Dec 5-7 bounce leg,
-// on the 19:00 UTC dot-plot catalyst, and is dead just beyond the
-// measured Dec 7 high ($48,770).
+// Final call (v2). It loses the measured Dec 8 low ($46,191) and
+// sweeps to $44,800, the exact midpoint of the $40,833 to $48,767
+// bounce, on the 19:00 UTC dot-plot catalyst, and is dead on an
+// hourly close above the measured Dec 8 high ($48,267).
 const CALL =
-  "BTC breaks the Dec 7 low at $45,868 and slips to $45,740 tomorrow as the 19:00 UTC dot plot keeps the 2027 path hawkish beyond the priced 25bp hike, lifting front-end yields and forcing Dec 5-7 bounce longs to cover. Dead above $48,770.";
+  "Tomorrow BTC loses the Dec 8 low at $46,191 and sweeps to $44,800, the exact midpoint of the $40,833 to $48,767 bounce, as the 19:00 UTC dot plot prints a 2027 path hawkish beyond the priced-in 25bp hike, lifting the 10-year from 5.01% toward 5.15% and stopping out Dec 5-7 bounce longs. Dead on an hourly close above $48,267, the Dec 8 high.";
 
 function countSentences(text: string): number {
   // Count sentence-ending punctuation. Prices use commas, not periods,

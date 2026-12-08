@@ -13,93 +13,90 @@ exact invalidation price where the call is dead.
 
 ## The call
 
-> BTC breaks the Dec 7 low at $45,868 and slips to $45,740 tomorrow as the 19:00 UTC dot plot keeps the 2027 path hawkish beyond the priced 25bp hike, lifting front-end yields and forcing Dec 5-7 bounce longs to cover. Dead above $48,770.
+Entry title: Sweep to $44,800, the bounce midpoint — dead above $48,267
 
-236 UTF-8 characters, 2 sentences. The text above is identical to
+> Tomorrow BTC loses the Dec 8 low at $46,191 and sweeps to $44,800, the exact midpoint of the $40,833 to $48,767 bounce, as the 19:00 UTC dot plot prints a 2027 path hawkish beyond the priced-in 25bp hike, lifting the 10-year from 5.01% toward 5.15% and stopping out Dec 5-7 bounce longs. Dead on an hourly close above $48,267, the Dec 8 high.
+
+342 UTF-8 characters, 2 sentences. The text above is identical to
 the output of `main.ts`.
 
 ## Price snapshot
 
-Source: Finnhub, Binance BTC/USDT. Timestamp: 2026-12-08 03:17:39
-UTC (10:17 WIB). Spot at snapshot: **$46,726.52**.
+Source: Finnhub, Binance BTC/USDT. Timestamp: 2026-12-08 17:40:53
+UTC. Spot at snapshot: **$46,909.55**.
 
 Daily candles (UTC):
 
 | Date | Open | High | Low | Close |
 | --- | ---: | ---: | ---: | ---: |
+| Dec 8 | 47,263.02 | 48,266.67 | 46,191.05 | — |
 | Dec 7 | 46,428.48 | 48,766.96 | 45,867.57 | 47,185.30 |
 | Dec 6 | 43,077.93 | 47,314.31 | 42,938.99 | 46,428.74 |
 | Dec 5 | 45,500.00 | 45,937.50 | 40,832.87 | 43,078.71 |
 
-24h range at snapshot: approx $46,067-$48,767. Context: BTC crashed
-to $40,832.87 on Dec 5, bounced +19.4% to the Dec 7 high of
-$48,766.96, and was fading -4.2% off that high at snapshot time;
--21% over 7 days. This snapshot is recorded here as rationale only;
-it does not appear in the entry text.
+Context: BTC crashed to $40,832.87 on Dec 5, bounced +19.4% to the
+Dec 7 high of $48,766.96, and on Dec 8 (UTC) opened at $47,263.02,
+reached a high of $48,266.67, and set a low of $46,191.05, with
+spot at $46,909.55 at the 17:40:53 UTC snapshot. This snapshot is
+recorded here as rationale only; the measured levels derived from
+it appear in the entry text.
 
 ## Level arithmetic
 
 Every price in the call is measured from the snapshot candles, not
 picked by feel:
 
-- Bounce leg: $40,832.87 (Dec 5 low) to $48,766.96 (Dec 7 high).
+- Bounce leg: $40,832.87 (Dec 5 low) to $48,766.96 (Dec 7 high),
+  stated in the call rounded as $40,833 to $48,767.
   Range = 48,766.96 - 40,832.87 = **$7,934.09**.
-- Target: the 38.2% retracement of that leg.
-  48,766.96 - 0.382 x 7,934.09 = 48,766.96 - 3,030.82 = $45,736.14,
-  stated in the call as **$45,740**.
-- Path anchor: the Dec 7 low, $45,867.57, stated as **$45,868**.
-  The 38.2% retrace sits just below that low, so the committed path
-  is one move: break the Dec 7 low, extend to the measured retrace.
-- Invalidation: **$48,770**, which is $3.04 beyond the measured
-  Dec 7 high of $48,766.96. A trade above that price reclaims the
-  bounce high and the fade thesis is dead. It is deliberately far
-  tighter than a round $50,000 invalidation, which would sit
-  $1,233.04 beyond the high and keep a dead fade alive through a
-  full reclaim.
-- For reference, the 50% retracement is $44,799.92. It is measured
-  too, but it is the field's saturated headline target, so the call
-  uses the sharper 38.2% level instead.
+- Target: the exact midpoint of that bounce.
+  ($40,833 + $48,767) / 2 = **$44,800**.
+  Using unrounded candles: (40,832.87 + 48,766.96) / 2 = $44,799.92,
+  stated in the call as **$44,800**.
+- Path anchor: the Dec 8 low, $46,191.05, stated as **$46,191**.
+  Losing that low confirms the fade off the Dec 8 high and opens
+  the sweep to the midpoint, stopping out Dec 5-7 bounce longs.
+- Invalidation: **$48,267**, the Dec 8 high of $48,266.67 rounded.
+  The call is dead on an hourly close above $48,267 — a reclaim
+  of the Dec 8 high on an hourly close, not a wick, kills the fade
+  thesis. It is deliberately far tighter than a round $50,000
+  invalidation, which would keep a dead fade alive through a full
+  reclaim.
 
 ## Catalyst verification (tomorrow: Wed 9 Dec 2026)
 
 The call's catalyst is the FOMC decision on **Wed 9 Dec 2026 at
-14:00 ET = 19:00 UTC** (02:00 WIB Thu 10 Dec), published with the
-Summary of Economic Projections / dot plot; Chair Warsh's press
-conference follows at 19:30 UTC. The market expects a 25bp hike to
-4.00-4.25% (from 3.75-4.00%), about 90% priced per CME FedWatch as
-of Dec 2.
+19:00 UTC**, published with the Summary of Economic Projections /
+dot plot. The market expects a 25bp hike to 4.00-4.25%, near-fully
+priced (95-99% across futures/Polymarket reporting). The US
+10-year is at 5.01% at snapshot time.
 
 That pricing is the mechanism the call trades: the hike itself is
-largely in the price, so the tradable surprise in the next 24 hours
-is the 2027 dot path. If the dots keep 2027 hawkish beyond the
-priced hike, front-end yields lift and the longs who bought the
-Dec 5-7 bounce are forced to cover — which is the flow that carries
-BTC through the Dec 7 low toward the 38.2% retrace.
+in the price, so the tradable surprise in the next 24 hours is the
+2027 dot path. If the dots print a 2027 path hawkish beyond the
+priced-in 25bp hike, the 10-year could push from 5.01% toward
+5.15-5.25%, tightening financial conditions and stopping out the
+longs who bought the Dec 5-7 bounce — which is the flow that
+carries BTC through the Dec 8 low toward the $44,800 midpoint.
+The call states the nearer 5.15% step; 5.25% is the upper end of
+the range considered.
 
-Sources checked for this catalyst: federalreserve.gov FOMC calendar
-(Dec 8-9 meeting), Saxo Fed preview dated 8 Dec, JPMorgan, and
-Motley Fool dated Dec 3; CME FedWatch pricing as of Dec 2. Other
-dated events on Dec 9 (RBNZ 01:00 UTC, Bank of Canada 14:45 UTC,
-China CPI 01:30 UTC, Broadcom/Adobe earnings after the US close)
-were considered and ranked below the FOMC, whose dot plot dominates
-the 24-hour window; US CPI falls on Thu 10 Dec 13:30 UTC and is not
-tomorrow's main event.
+Other dated events on Dec 9 were considered and ranked below the
+FOMC, whose dot plot dominates the 24-hour window.
 
 ## How the call was chosen
 
-Fifteen candidate calls across both directions were drafted and
-scored in order on exact invalidation, committed direction/path,
-24h-specific catalyst with mechanism, and single-thesis coherence.
-Drafts with a vague invalidation, a two-sided hedge, a recap clause,
-or an unmeasured target were killed. The winning fade beat the
-runner-up long squeeze on catalyst alignment: with price fading
--4.2% off the Dec 7 high into a ~90%-priced hike, a hawkish hold of
-the 2027 dot path is a smaller, sharper surprise than the dovish
-dot surprise a squeeze through the high would require. It also
-beats the field's common archetypes — long to $50,000 on a "dovish
-FOMC" (against the priced hike, round unmeasured target) and fade
-to $44,800 with invalidation above $50,000 (saturated target, lazy
-invalidation) — on measured levels and catalyst specificity.
+Candidate calls were scored in order on exact invalidation,
+committed direction/path, 24h-specific catalyst with mechanism,
+and single-thesis coherence. Drafts with a vague invalidation, a
+two-sided hedge, a recap clause, or an unmeasured target were
+killed. This v2 sharpens the v1 fade with fresh Dec 8 price
+action: the path anchor moves to the measured Dec 8 low
+($46,191), the target to the exact midpoint of the Dec 5-7
+bounce ($44,800), the invalidation to an hourly close above the
+measured Dec 8 high ($48,267), and the catalyst mechanism to a
+measured 10-year level (5.01% toward 5.15%) tied to the hawkish
+2027 dots beyond the near-fully priced 25bp hike.
 
 ## Run
 
